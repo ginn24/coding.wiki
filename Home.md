@@ -5,7 +5,7 @@ SW 역량테스트 대비
 - 프로그래머스: https://programmers.co.kr 
 
 ## C/C++  
-<h3 id="-">수학</h3>
+<h3 id="-">STL</h3>
 <ul>
 <li><a href="https://baactree.tistory.com/29">STL 사용법</a></li>
 </ul>
@@ -20,6 +20,7 @@ SW 역량테스트 대비
 - [ ] <a href="https://www.acmicpc.net/problem/6588">골드바흐의 추측</a>
 
 <h3 id="-">브루트 포스</h3>
+
 - [x] <a href="https://www.acmicpc.net/problem/2309">일곱 난쟁이</a>
 - [x] <a href="https://www.acmicpc.net/problem/1476">날짜 계산</a>
 - [ ] <a href="https://www.acmicpc.net/problem/14500">테트로미노</a>
